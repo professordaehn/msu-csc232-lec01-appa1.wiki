@@ -30,7 +30,8 @@ Sometimes these are styled to make them aesthetically pleasing. For example:
  * so as to make what appears to be a block structure.
  */
 
-Additionally, we also find multi-line comments written in a manner analogous to Javadoc documentation comments:
+Additionally, we also find multi-line comments written in a manner analogous to Javadoc
+documentation comments:
 
 /**
  * Here, the starting delimiter includes two asterisks
