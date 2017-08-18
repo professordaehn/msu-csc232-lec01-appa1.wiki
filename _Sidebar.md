@@ -1,4 +1,4 @@
-1. Comments
+1. [Comments](Comments)
 1. Identifiers and keywords
 1. Primitive data types
 1. Variables
