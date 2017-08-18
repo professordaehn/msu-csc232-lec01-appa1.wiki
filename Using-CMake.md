@@ -1,1 +1,0 @@
-Here we describe how to use `cmake` to build and execute the code found in this repository.
