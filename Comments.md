@@ -1,5 +1,3 @@
-## Comments
-
 ### Single-line comments
 
 ```c++
