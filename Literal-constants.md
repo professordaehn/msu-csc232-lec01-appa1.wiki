@@ -1,0 +1,1 @@
+You use **literal constants** to indicate particular values within a program. For example, the `4` and `3` in the above definition of `volume` are literal constants.
