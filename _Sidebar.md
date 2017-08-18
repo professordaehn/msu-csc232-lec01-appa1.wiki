@@ -1,3 +1,4 @@
+1. [Home](Home)
 1. [Comments](Comments)
 1. [Identifiers and keywords](Identifiers-and-keywords)
 1. Primitive data types
