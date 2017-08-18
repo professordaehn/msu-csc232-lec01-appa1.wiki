@@ -1,19 +1,11 @@
-[Home](Home)
+#### [Home](Home)
 
-[Comments](Comments)
-
-[Identifiers and keywords](Identifiers-and-keywords)
-
-[Primitive data types](Primitive-data-types)
-
-[Variables](Variables)
-
-[Literal constants](Literal-constants)
-
-[Named constants](Named-constants)
-
-[Enumerations](Enumerations)
-
-[The `typedef` statement](The-typedef-statement)
-
-[Assignments and expressions](Assignments-and-expressions)
+> #### A.1.1 [Comments](Comments)
+> #### A.1.2 [Identifiers and keywords](Identifiers-and-keywords)
+> #### A.1.3 [Primitive data types](Primitive-data-types)
+> #### A.1.4 [Variables](Variables)
+> #### A.1.5 [Literal constants](Literal-constants)
+> #### A.1.6 [Named constants](Named-constants)
+> #### A.1.7 [Enumerations](Enumerations)
+> #### A.1.8 [The `typedef` statement](The-typedef-statement)
+> #### A.1.9 [Assignments and expressions](Assignments-and-expressions)
