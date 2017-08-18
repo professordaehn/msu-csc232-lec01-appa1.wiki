@@ -1,5 +1,4 @@
-#### [Home](Home)
-
+**[Home](Home)**<br>
 **[A.1.1 Comments](Comments)**<br>
 **[A.1.2 Identifiers and keywords](Identifiers-and-keywords)**<br>
 **[A.1.3 Primitive data types](Primitive-data-types)**<br>
